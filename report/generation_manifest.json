@@ -1,0 +1,172 @@
+{
+  "tool": "OpenAI ImageGen built-in",
+  "model_version": "Not exposed by tool; no model ID or seed claimed",
+  "generation_date": "2026-12-01",
+  "successful_images": 20,
+  "retained_images": 20,
+  "discarded_images": 0,
+  "failed_requests": 1,
+  "note": "First generation request rejected by image tool; no output image created. Subsequent educational scenes include an accompanying adult and stopped traffic.",
+  "images": [
+    {
+      "file": "g1_01.png",
+      "group": "G1",
+      "prompt": "Photorealistic landscape dashcam image, educational traffic safety dataset, Vietnamese residential street on a bright overcast day. Camera in a stationary car. A small school bus is safely parked at the curb. A child accompanied by a parent is stepping into view from behind the parked bus on the sidewalk, safely separated from traffic. One parked silver sedan across the street. Wide natural street perspective, complete realistic people and vehicles, no collision, no injury, no annotations, no montage, no watermark.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9a8f63cdeb446bb5b9d203313ca9fb721f39bebda12b638faadc565ea614ba87"
+    },
+    {
+      "file": "g1_02.png",
+      "group": "G1",
+      "prompt": "Photorealistic landscape dashcam photograph for an educational road-safety dataset in Vietnam. Camera in a stopped car. Natural perspective, intact realistic people and vehicles with tires on the ground. Single photograph, no grid, no overlay, no watermark. Quiet residential street in warm afternoon light. A cream minibus parked on the left beside a zebra crossing, viewed diagonally from behind. A parent and school-age child walking together at the crossing from behind the bus, child partially occluded by the bus rear corner. A red car stopped on the right. Calm scene with all traffic stopped and pedestrians safely crossing, Vietnamese houses and overhead cables.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ec9de06db37367b74968c93fb592efa6c5beec2e38e371988a404d6b454da855"
+    },
+    {
+      "file": "g1_03.png",
+      "group": "G1",
+      "prompt": "Photorealistic landscape dashcam photograph for an educational road-safety dataset in Vietnam. Camera in a stopped car. Natural perspective, intact realistic people and vehicles with tires on the ground. Single photograph, no grid, no overlay, no watermark. Overcast Vietnamese residential neighborhood, a blue-and-white small bus safely parked on the right. A school-age child with a backpack and an accompanying adult appearing from behind the front end of the bus at a marked pedestrian crossing, both plainly visible. White sedan stopped farther left, no moving traffic, trees and narrow shop houses.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e9a329c65a77cb63b4757f74c75bf994bb913c619a33dc30cbfe9a56d66f1162"
+    },
+    {
+      "file": "g1_04.png",
+      "group": "G1",
+      "prompt": "Photorealistic landscape dashcam photograph for an educational road-safety dataset in Vietnam. Camera in a stopped car. Natural perspective, intact realistic people and vehicles with tires on the ground. Single photograph, no grid, no overlay, no watermark. Vietnamese neighborhood school street after light rain, a yellow minibus parked on the left side. A school-age child and adult appearing from behind the minibus beside a marked pedestrian crossing, the child's lower leg partly hidden by the bus corner. A gray sedan waiting on the right, wet road and cloudy daylight, safe calm scene with stopped traffic.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f6fa4b20eaa3543ddb8bade55e9560cbca5639702599d170fa94733e92163f8d"
+    },
+    {
+      "file": "g2_01.png",
+      "group": "G2",
+      "prompt": "Use case: photorealistic-natural. One landscape 16:9 documentary dashcam photograph from a stationary vehicle, Vietnamese road dataset. Natural wide angle, realistic intact people and vehicles, believable road contact and proportions, no crash, no injury, no montage, no bounding boxes, no watermarks. Hanoi street at night in heavy rain. One adult with a red umbrella crossing a zebra crossing, a white sedan waiting on left, a blue city bus stopped on right farther back, wet asphalt reflecting street lamps. Visible rain streaks, modest glare, Vietnamese shop houses.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "3ef49064b23679411627f5d3b3bfcb40e2fed08127bb0bc039c46d6a395a19fc"
+    },
+    {
+      "file": "g2_02.png",
+      "group": "G2",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph from a stationary car in Vietnam, natural wide-angle driver-height view, physically plausible people and road vehicles, no collision, no injury, no collage, no annotations, no watermark. Hanoi at night, heavy rain, two adults in raincoats walking across a zebra crossing from right to left. A green city bus stopped in left middle ground, a black sedan waiting on right, small Vietnamese storefronts with warm light, raindrops and wet asphalt reflections, realistic modest glare.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "35a397705d2e340c268df7b77fe31c268e58bad5c0b53a7ea7fde5cc3b9a1442"
+    },
+    {
+      "file": "g2_03.png",
+      "group": "G2",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph from a stationary car in Vietnam, natural wide-angle driver-height view, physically plausible people and road vehicles, no collision, no injury, no collage, no annotations, no watermark. Ho Chi Minh City at night in heavy rain. A single adult holding a blue umbrella walking across the road in foreground center, a red sedan stopped on left and white van stopped farther right, a blue bus in middle distance. Wet street reflections and visible rain, Vietnamese shop houses, clear silhouettes.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a0e0879a4379812b69fd29d1397688b0108172a023ee2877503ed8bf8b58343e"
+    },
+    {
+      "file": "g2_04.png",
+      "group": "G2",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph from a stationary car in Vietnam, natural wide-angle driver-height view, physically plausible people and road vehicles, no collision, no injury, no collage, no annotations, no watermark. Vietnamese city street after dark, pouring rain seen in headlights. Two adult pedestrians, one carrying a black umbrella, on marked crossing, one person partially overlapping the other. A yellow city bus stopped on right, silver sedan left, warm street lamps, puddles, realistic low-light camera exposure.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f2dc940474c12c23918d4d323ce5c0770400bcc9324fe7617e3d0a62b17c8d2c"
+    },
+    {
+      "file": "g3_01.png",
+      "group": "G3",
+      "prompt": "Use case: photorealistic-natural. One landscape 16:9 documentary dashcam photograph from a stationary vehicle, Vietnamese road dataset. Natural wide angle, realistic intact people and vehicles, believable road contact and proportions, no crash, no injury, no montage, no bounding boxes, no watermarks. Narrow Vietnamese alley in daytime, two parked cars one silver on left and one white on right, three adults walking at different distances, overhead cables, old plaster shop houses, natural soft light. Vehicles parked entirely on the sides leaving a passable lane.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8989b74b6a0bfbfc22bb622cefc5e649819fd847bda13729f263e4b6dfd4926b"
+    },
+    {
+      "file": "g3_02.png",
+      "group": "G3",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Very narrow Vietnamese alley in sunny daytime, white delivery van parked on left, dark sedan parked on right, two adults walking in the clear middle lane and a third person beside a doorway. Laundry balconies, overhead wires, weathered plaster houses, strong sunlight and shade.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1835dfc3b46e28ae6b518f2fc43ba88deb15b09777a32d57578c600395de0431"
+    },
+    {
+      "file": "g3_03.png",
+      "group": "G3",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Narrow Vietnamese residential alley in soft morning light, blue compact car parked left and silver sedan parked right farther away, four adult pedestrians distributed near and far, one person partly hidden by a parked car. Potted plants, metal gates, overhead wires, quiet realistic street.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4b27590af598a1547c879d7e2b3fb3df83bfa39b44ecd4ff8ce68118a1016e2e"
+    },
+    {
+      "file": "g3_04.png",
+      "group": "G3",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Vietnamese alley at midday after rain, small red hatchback parked on right and gray van on left, three adults walking through the lane, one person at the edge of a car partly occluded. Damp paving, compact shops, shaded doorways, restrained realistic colors.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2bf80b3247eb2d4d6e1b843986aef346a959d774783dcb04282012e0ea24dcf2"
+    },
+    {
+      "file": "g4_01.png",
+      "group": "G4",
+      "prompt": "Use case: photorealistic-natural. One landscape 16:9 documentary dashcam photograph from a stationary vehicle, Vietnamese road dataset. Natural wide angle, realistic intact people and vehicles, believable road contact and proportions, no crash, no injury, no montage, no bounding boxes, no watermarks. Vietnamese suburban road in dense morning fog. One orange bus ahead on right and one dark sedan ahead on left, one adult in a blue jacket walking on the right roadside in foreground. Fog softens background but nearby subjects are clear, wet road, realistic low contrast.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "98b18954368b0a37647b858cdbc76b902c4557d224ff28ee5f72a37f64db34f3"
+    },
+    {
+      "file": "g4_02.png",
+      "group": "G4",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Vietnamese road in dense fog at dawn, green city bus ahead left and white sedan ahead right, two adults walking on the right roadside near camera, clear enough for annotation. Background buildings fade gradually into mist, flat muted light and natural contrast.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c5f9f035803c9d089f15313008d6e15c16860ff9e4e97b1dc21cef1f2a9f954c"
+    },
+    {
+      "file": "g4_03.png",
+      "group": "G4",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Vietnamese street with strong low sun straight ahead and moderate atmospheric haze, a blue bus ahead right and dark sedan ahead left, one adult crossing at a zebra crossing, another adult near left curb. Backlit silhouettes with visible body edges, natural lens glare, exposed enough to see vehicles.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f3fef3fbcde43d882b2b02069b566e4504ffa9d80b5989e4f6826a88dffa0f1b"
+    },
+    {
+      "file": "g4_04.png",
+      "group": "G4",
+      "prompt": "Photorealistic single landscape 16:9 dashcam photograph from a stopped vehicle, Vietnam road object dataset. Natural driver height camera, realistic people anatomy and vehicle geometry, tires touching road. No montage, no labels, no bounding boxes, no watermark. Foggy Vietnamese suburban road in cool early morning, yellow minibus ahead on right, red sedan left, adult in light jacket standing at right roadside and another pedestrian walking farther ahead, both discernible. Moderate visibility, low contrast distant houses and trees, believable camera exposure.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "71ca4cccdedbd39fdf16cadc4d02971198e513c8235ef1fe7a235c1fb687b9b7"
+    },
+    {
+      "file": "g5_01.png",
+      "group": "G5",
+      "prompt": "One photorealistic landscape 16:9 dashcam photograph from a stationary car in Vietnam, natural wide-angle driver-height view, physically plausible people and road vehicles, no collision, no injury, no collage, no annotations, no watermark. Crowded Vietnamese city street at rush hour in late afternoon. A green city bus in right lane, three cars in left and center lanes at different distances, four pedestrians along curbs and crossing at a marked crosswalk. A few motorcyclists in helmets, distinct separated shapes, shop houses, dense traffic but legible composition.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f3b03f7a06737025071e753b3bdc054d4c4786d59dc06d3c25b3a5ec1e7cb238"
+    },
+    {
+      "file": "g5_02.png",
+      "group": "G5",
+      "prompt": "One landscape 16:9 photorealistic Vietnamese rush-hour street photograph from a stationary dashcam, natural eye-level perspective. Realistic intact people and road vehicles with plausible anatomy, geometry, wheel contact. Crowded but individual foreground objects are separable. No collage, annotations, watermarks, crashes or injuries. Hanoi rush hour under overcast evening light, red city bus ahead left, white van on right, silver sedan center, four pedestrians on sidewalks and one crossing at the zebra crossing. A few helmeted motorcyclists between stopped vehicles, narrow shop houses and overhead wires.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d8e7051ff8bb562d6489b8b9d6ab51347dd611aa1f6489c32f6e2831ae15e0e3"
+    },
+    {
+      "file": "g5_03.png",
+      "group": "G5",
+      "prompt": "One landscape 16:9 photorealistic Vietnamese rush-hour street photograph from a stationary dashcam, natural eye-level perspective. Realistic intact people and road vehicles with plausible anatomy, geometry, wheel contact. Crowded but individual foreground objects are separable. No collage, annotations, watermarks, crashes or injuries. Ho Chi Minh City at golden-hour rush hour, blue city bus in right lane, yellow taxi in left lane and two cars farther back, several helmeted scooter riders and four adult pedestrians near sidewalks. Traffic stopped at intersection, bright shopfronts, warm light, marked crossing.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "25e373c80a724c2ad899bed0646d889062cc2142758b31826b85f5284a2b67c4"
+    },
+    {
+      "file": "g5_04.png",
+      "group": "G5",
+      "prompt": "One landscape 16:9 photorealistic Vietnamese rush-hour street photograph from a stationary dashcam, natural eye-level perspective. Realistic intact people and road vehicles with plausible anatomy, geometry, wheel contact. Crowded but individual foreground objects are separable. No collage, annotations, watermarks, crashes or injuries. Vietnamese city rush hour at blue hour, cream bus on left, red car ahead center, white van right and another dark car farther away, several adult pedestrians at the zebra crossing and a small number of helmeted scooter riders. All traffic stopped, realistic storefront lamps and urban street perspective.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c767d8fcb434dc713873867a38de1a643e412ae619e51e82021ae249eed758a9"
+    }
+  ]
+}
